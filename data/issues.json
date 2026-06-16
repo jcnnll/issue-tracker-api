@@ -1,0 +1,16 @@
+[
+  {
+    "id": "0e8aaf13-e8d6-4223-8467-c249c7ab921f",
+    "title": "Test Issue",
+    "description": "This is a test issue",
+    "priority": "medium",
+    "status": "open"
+  },
+  {
+    "id": "676f4042-dc85-4a24-996f-c569ea6c8213",
+    "title": "Changed title",
+    "description": "Changed description",
+    "priority": "medium",
+    "status": "open"
+  }
+]
